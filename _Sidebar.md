@@ -1,6 +1,6 @@
 ### Home
 
-- [Presentación equipo]
+- [Presentación equipo](https://github.com/dfgoUniandes/moviles-djam-uniandes/wiki)
 
 ### Inception
 
