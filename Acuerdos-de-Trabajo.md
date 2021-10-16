@@ -1,6 +1,6 @@
 # Acuerdos.
 ## Comunicación
-1. Para el tema de la comunicación el equipo establece, que se creara un grupo por Whatsapp para mantener la comunicación inmediata del grupo y un grupo alternativo por Slack para realizar algún acompañamiento en una actividad determinada.
+1. Para el tema de la comunicación el equipo establece, que se creará un grupo por Whatsapp para mantener la comunicación inmediata del grupo y un grupo alternativo por Slack para realizar algún acompañamiento en una actividad determinada.
 
 2. Adicional a esto cada integrante se compromete a comunicar a tiempo alguna dificultad o escenario negativo que lleve a una situación de atraso al equipo con respecto al trabajo que se debe entregar. (Esto se puede realizar por Slack, Whatsapp o Correo electrónico)
 
@@ -16,7 +16,7 @@ Cada integrante del grupo se compromete a cumplir las normas básicas y llevar a
 Como integrantes del grupo, cada uno se compromete a realizar el trabajo con la mayor calidad posible con las propias tareas o grupales, algunas de las acciones para llevar a cabo esto son las siguientes:
 
 1. Revisión de código por pares, esto ayudaría mucho al conocimiento del código por parte de cada uno de los integrantes además de exigir mejor coherencia semántica y prácticas correctas de desarrollo de software.
-2. Refinamiento en las tareas, con esto queremos decir que las tareas propuestas en el tablero de proyecto sean explicitas, no se extiendas en funcionalidad y que solo se agreguen las que de verdad se van a utilizar.
+2. Refinamiento en las tareas, con esto queremos decir que las tareas propuestas en el tablero de proyecto sean explícitas, no se extiendan en funcionalidad y que solo se agreguen las que de verdad se van a utilizar.
 
 ## Estimación de tiempo
 La gestión de tiempos reúne todos aquellos procesos necesarios para asegurar el correcto desarrollo de las distintas tareas, dentro de los plazos especificados, así como de las herramientas para el control y seguimiento de la planificación temporal y la programación del proyecto. 
