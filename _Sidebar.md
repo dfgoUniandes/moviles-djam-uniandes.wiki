@@ -4,7 +4,7 @@
 
 ### Inception
 
-- [Acuerdos de trabajo]
+- [Acuerdos de trabajo](https://github.com/dfgoUniandes/moviles-djam-uniandes/wiki/Acuerdos-de-Trabajo)
 - [Acuerdos de manejo de repositorio]
 - [Producto Backlog]
 
