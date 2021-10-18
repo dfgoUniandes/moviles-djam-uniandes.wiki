@@ -2,6 +2,10 @@
 
 - [Presentación equipo](https://github.com/dfgoUniandes/moviles-djam-uniandes/wiki)
 
+### Bitacoras de reunión
+
+- [Reunión 1]()
+
 ### Inception
 
 - [Contrato de trabajo](https://github.com/dfgoUniandes/moviles-djam-uniandes/wiki/Contrato-de-trabajo-del-equipo)
