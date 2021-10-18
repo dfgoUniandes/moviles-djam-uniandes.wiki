@@ -9,6 +9,9 @@
 - [Acuerdos de manejo de repositorio](https://github.com/dfgoUniandes/moviles-djam-uniandes/wiki/Manejo-de-flujos-de-trabajo.)
 - [Product Backlog](https://github.com/dfgoUniandes/moviles-djam-uniandes/wiki/Product-backlog)
 
+#### Diseño
+- [Mockups Vynils djam](https://www.figma.com/file/vdMwibLod7R1apAbPFxJo5/Vinyls-djam?node-id=221%3A1891)
+
 ### Sprint 1
 
 ### Sprint 2
