@@ -4,7 +4,7 @@
 
 ### Bitacoras de reunión
 
-- [Reunión 1]()
+- [Reunión 1](https://github.com/dfgoUniandes/moviles-djam-uniandes/wiki/Reuni%C3%B3n-1---Inicial)
 
 ### Inception
 
