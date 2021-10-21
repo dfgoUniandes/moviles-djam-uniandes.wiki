@@ -2,15 +2,14 @@
 
 | Ítem | Descripción                                     | Sub-items |
 | ---- | ----------------------------------------------- |--|
-| 1    | Presentación integrantes                        | |
-| 2    | Socialización de experiencia de los integrantes | |
-| 3    | Establecimiento de canales de comunicación      | |
-| 4    | Realización de acuerdo de trabajo.              | Acuerdos.              |
-|     |  | Metodología de trabajo.              |
-|     | | Manejo de flujos de trabajo.              |
-|     |  | Acuerdos de repositorio.              |
-| 5    | Acuerdos de responsabilidad.                    |
-| 6    | Asignación de tareas de la primera semana.      |
+| 1    | Revision de retroalimentacion                        | |
+| 2    | Verificacion de criterios de evaluacion | |
+| 3    | Realizacion de video de reunión 2     | |
+| 4    | Definicion de product backlog              | Sprint backlog 1             |
+|     |  | Sprint backlog 2              |
+|     | | Sprint backlog 3              |
+| 5    | Realizacion de configuracion de etiquetas, milestones e issues                   |
+| 6    | Asignación de tareas pendientes de segunda semana.      |
 
 ## Video de reunión de equipo de trabajo.
 
