@@ -12,6 +12,7 @@
 |HU07 |Crear un álbum|Como coleccionista quiero agregar un álbum al listado|
 |HU08 |Comentar un álbum|Como coleccionista quiero comentar un álbum para dar a conocer mi opinión|
 
+## Historias de usuario opcionales.
 | ID | Nombre | Resumen |
 | ------ | ------ |------ |
 |HU09 |Asociar tracks con un álbum|Como coleccionista quiero agregar tracks a un álbum para actualizar el catálogo|
