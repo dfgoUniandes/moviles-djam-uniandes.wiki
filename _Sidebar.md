@@ -17,7 +17,10 @@
 - [Mockups Vynils djam](https://www.figma.com/file/vdMwibLod7R1apAbPFxJo5/Vinyls-djam?node-id=221%3A1891)
 
 ### Sprint 1
+- [Sprint Backlog 1]()
 
 ### Sprint 2
+- [Sprint Backlog 2]()
 
 ### Sprint 3
+- [Sprint Backlog 3]()
