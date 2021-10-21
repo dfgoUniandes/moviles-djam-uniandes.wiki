@@ -2,9 +2,10 @@
 
 - [Presentación equipo](https://github.com/dfgoUniandes/moviles-djam-uniandes/wiki)
 
-### Bitacoras de reunión
+### Reuniones y seguimientos
 
 - [Reunión 1](https://github.com/dfgoUniandes/moviles-djam-uniandes/wiki/Reuni%C3%B3n-1---Inicial)
+- [Reunión 2]()
 
 ### Inception
 
