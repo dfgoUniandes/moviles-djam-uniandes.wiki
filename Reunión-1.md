@@ -1,6 +1,6 @@
 ## Bitacora reunión 1.
 
-| Ítem | Descripción                                     | SubItems |
+| Ítem | Descripción                                     | Sub-items |
 | ---- | ----------------------------------------------- |--|
 | 1    | Presentación integrantes                        | |
 | 2    | Socialización de experiencia de los integrantes | |
