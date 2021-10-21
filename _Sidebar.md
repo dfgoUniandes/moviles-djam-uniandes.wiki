@@ -17,7 +17,7 @@
 - [Mockups Vynils djam](https://www.figma.com/file/vdMwibLod7R1apAbPFxJo5/Vinyls-djam?node-id=221%3A1891)
 
 ### Sprint 1
-- [Sprint Backlog 1]()
+- [Sprint Backlog 1](https://github.com/dfgoUniandes/moviles-djam-uniandes/wiki/Sprint-Backlog-1)
 
 ### Sprint 2
 - [Sprint Backlog 2]()
