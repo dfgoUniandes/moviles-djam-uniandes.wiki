@@ -23,4 +23,4 @@
 - [Sprint Backlog 2](https://github.com/dfgoUniandes/moviles-djam-uniandes/wiki/Sprint-Backlog-2)
 
 ### Sprint 3
-- [Sprint Backlog 3]()
+- [Sprint Backlog 3](https://github.com/dfgoUniandes/moviles-djam-uniandes/wiki/Sprint-Backlog-3)
