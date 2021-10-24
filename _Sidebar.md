@@ -1,35 +1,37 @@
-### Home
+## Home
 
 - [Presentación equipo](https://github.com/dfgoUniandes/moviles-djam-uniandes/wiki)
 
-### Visión del proyecto
+## Visión del proyecto
 
 - [Introducción del proyecto](https://github.com/dfgoUniandes/moviles-djam-uniandes/wiki/Introducci%C3%B3n-del-proyecto)
 - [Entregables del proyecto]()
 
-### Reuniones y seguimientos
+## Reuniones y seguimientos
 
 - [Reunión 1](https://github.com/dfgoUniandes/moviles-djam-uniandes/wiki/Reuni%C3%B3n-1)
 - [Reunión 2](https://github.com/dfgoUniandes/moviles-djam-uniandes/wiki/Reuni%C3%B3n-2)
 
-### Inception
+## Inception
 
 - [Contrato de trabajo](https://github.com/dfgoUniandes/moviles-djam-uniandes/wiki/Contrato-de-trabajo-del-equipo)
 - [Acuerdos de trabajo](https://github.com/dfgoUniandes/moviles-djam-uniandes/wiki/Acuerdos-de-Trabajo)
 - [Acuerdos de manejo de repositorio](https://github.com/dfgoUniandes/moviles-djam-uniandes/wiki/Manejo-de-flujos-de-trabajo.)
 - [Product Backlog](https://github.com/dfgoUniandes/moviles-djam-uniandes/wiki/Product-backlog)
 
-#### Diseño
+## Diseño
 - [Mockups Vynils djam](https://www.figma.com/file/vdMwibLod7R1apAbPFxJo5/Vinyls-djam?node-id=221%3A1891) 
-
 Seleccionar pestaña prototipo para ver flujos entre pantallas.
 - [Prototipo navegable](https://www.figma.com/proto/vdMwibLod7R1apAbPFxJo5/Vinyls-djam?node-id=221%3A1894&scaling=scale-down&page-id=221%3A1891&starting-point-node-id=221%3A1894&show-proto-sidebar=1)
 
-### Sprint 1
+## Sprint 1
 - [Sprint Backlog 1](https://github.com/dfgoUniandes/moviles-djam-uniandes/wiki/Sprint-Backlog-1)
+- [Tablero de tareas Sprint 1](https://github.com/dfgoUniandes/moviles-djam-uniandes/projects/2)
 
-### Sprint 2
+## Sprint 2
 - [Sprint Backlog 2](https://github.com/dfgoUniandes/moviles-djam-uniandes/wiki/Sprint-Backlog-2)
+- [Tablero de tareas Sprint 2](https://github.com/dfgoUniandes/moviles-djam-uniandes/projects/3)
 
-### Sprint 3
+## Sprint 3
 - [Sprint Backlog 3](https://github.com/dfgoUniandes/moviles-djam-uniandes/wiki/Sprint-Backlog-3)
+- [Tablero de tareas Sprint 3](https://github.com/dfgoUniandes/moviles-djam-uniandes/projects/4)
