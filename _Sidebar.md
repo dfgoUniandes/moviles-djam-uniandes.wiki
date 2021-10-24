@@ -2,6 +2,10 @@
 
 - [Presentación equipo](https://github.com/dfgoUniandes/moviles-djam-uniandes/wiki)
 
+### Visión del proyecto
+
+- [Introducción del proyecto]()
+
 ### Reuniones y seguimientos
 
 - [Reunión 1](https://github.com/dfgoUniandes/moviles-djam-uniandes/wiki/Reuni%C3%B3n-1)
