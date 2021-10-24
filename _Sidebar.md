@@ -5,6 +5,7 @@
 ### Visión del proyecto
 
 - [Introducción del proyecto](https://github.com/dfgoUniandes/moviles-djam-uniandes/wiki/Introducci%C3%B3n-del-proyecto)
+- [Entregables del proyecto]()
 
 ### Reuniones y seguimientos
 
