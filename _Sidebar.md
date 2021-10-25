@@ -18,6 +18,7 @@
 - [Acuerdos de trabajo](https://github.com/dfgoUniandes/moviles-djam-uniandes/wiki/Acuerdos-de-Trabajo)
 - [Acuerdos de manejo de repositorio](https://github.com/dfgoUniandes/moviles-djam-uniandes/wiki/Manejo-de-flujos-de-trabajo.)
 - [Product Backlog](https://github.com/dfgoUniandes/moviles-djam-uniandes/wiki/Product-backlog)
+- [Retrospectiva Sprint 0](https://github.com/dfgoUniandes/moviles-djam-uniandes/wiki/Retrospectiva)
 
 ## Diseño
 ### - [Prototipo navegable](https://www.figma.com/proto/vdMwibLod7R1apAbPFxJo5/Vinyls-djam?node-id=221%3A1894&scaling=scale-down&page-id=221%3A1891&starting-point-node-id=221%3A1894&show-proto-sidebar=1)
