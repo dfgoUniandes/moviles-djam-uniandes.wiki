@@ -11,7 +11,7 @@
 - [Seguimiento sprints milestones](https://github.com/dfgoUniandes/moviles-djam-uniandes/milestones)
 - [Reunión 1](https://github.com/dfgoUniandes/moviles-djam-uniandes/wiki/Reuni%C3%B3n-1)
 - [Reunión 2](https://github.com/dfgoUniandes/moviles-djam-uniandes/wiki/Reuni%C3%B3n-2)
-- [Reunión 3]()
+- [Reunión 3](https://github.com/dfgoUniandes/moviles-djam-uniandes/wiki/Reuni%C3%B3n-3)
 
 ## Inception
 
