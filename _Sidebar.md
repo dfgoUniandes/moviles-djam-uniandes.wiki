@@ -2,10 +2,12 @@
 
 - [Presentación equipo](https://github.com/dfgoUniandes/moviles-djam-uniandes/wiki)
 
-## Visión del proyecto
+## Visión de arquitectura
 
 - [Introducción del proyecto](https://github.com/dfgoUniandes/moviles-djam-uniandes/wiki/Introducci%C3%B3n-del-proyecto)
 - [Entregables del proyecto]()
+- [Diagrama de contexto](https://drive.google.com/file/d/1EcNd87vWi6_BDFzqO7oEx0DSpsWAvEhW/view)
+- [Diagrama de GUI](https://drive.google.com/file/d/1tN2c36fvR-idINNcIbAmZ5DTd4ZNXNMw/view)
 
 ## Reuniones y seguimientos
 - [Seguimiento sprints milestones](https://github.com/dfgoUniandes/moviles-djam-uniandes/milestones)
