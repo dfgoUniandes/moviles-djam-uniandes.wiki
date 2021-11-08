@@ -10,3 +10,5 @@
 | 6    | Asignación de tareas pendientes de cuarta semana.      |
 
 ## Video de reunión de equipo de trabajo.
+
+### [Video de reunión 4](https://drive.google.com/file/d/1fhx63mW5jR9DLavXdxaws0ibEvwLL7ft/view?usp=sharing)
