@@ -9,7 +9,7 @@
 - [Diagrama de contexto](https://drive.google.com/file/d/1EcNd87vWi6_BDFzqO7oEx0DSpsWAvEhW/view)
 - [Diagrama de GUI](https://drive.google.com/file/d/1tN2c36fvR-idINNcIbAmZ5DTd4ZNXNMw/view)
 - [Diagrama de Componentes](https://github.com/dfgoUniandes/moviles-djam-uniandes/wiki/Diagrama-de-Componentes)
-- [Diagrama de Paquetes]()
+- [Diagrama de Paquetes](https://github.com/dfgoUniandes/moviles-djam-uniandes/wiki/Diagrama-de-paquetes)
 
 ## Reuniones y seguimientos
 - [Seguimiento sprints milestones](https://github.com/dfgoUniandes/moviles-djam-uniandes/milestones)
