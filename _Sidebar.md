@@ -8,7 +8,7 @@
 - [Entregables del proyecto]()
 - [Diagrama de contexto](https://drive.google.com/file/d/1EcNd87vWi6_BDFzqO7oEx0DSpsWAvEhW/view)
 - [Diagrama de GUI](https://drive.google.com/file/d/1tN2c36fvR-idINNcIbAmZ5DTd4ZNXNMw/view)
-- [Diagrama de Componentes]()
+- [Diagrama de Componentes](https://github.com/dfgoUniandes/moviles-djam-uniandes/wiki/Diagrama-de-Componentes)
 - [Diagrama de Paquetes]()
 
 ## Reuniones y seguimientos
