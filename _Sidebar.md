@@ -40,6 +40,7 @@ Seleccionar pestaña prototipo para ver flujos entre pantallas.
 - [Estrategia de pruebas](https://drive.google.com/file/d/16F-QZpiCVG0hYFfqADJpQnv3-AA9ydXO/view?usp=sharing)
 - [Retrospectiva Sprint 1](https://github.com/dfgoUniandes/moviles-djam-uniandes/wiki/Retrospectiva-Sprint-1)
 - [Calculo de velocidad Sprint 1](https://github.com/dfgoUniandes/moviles-djam-uniandes/wiki/Calculo-Velocidad-Sprint-1)
+- [Grafico de velocidad Sprint 1](https://user-images.githubusercontent.com/78274992/142805283-72e591ea-507e-41e3-9025-2eee86219233.png)
 
 ## Sprint 2
 - [Sprint Backlog 2](https://github.com/dfgoUniandes/moviles-djam-uniandes/wiki/Sprint-Backlog-2)
