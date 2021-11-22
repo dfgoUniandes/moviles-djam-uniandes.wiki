@@ -1,3 +1,3 @@
 ## Diagrama de componentes proyecto vinilos
 
-![image](https://user-images.githubusercontent.com/78925077/140673151-356c79de-2b1d-4940-b802-cc5ad5f62478.png)
+![image](https://user-images.githubusercontent.com/78274992/142790721-72a09384-051c-4a40-8b63-98890b6c507f.png)
