@@ -7,7 +7,7 @@
 | 3    | Realizacion de video de reunión 6    | |
 | 4    | Definicion de product backlog              | Revision Sprint backlog 2             |
 | 5    | Realizacion de configuracion de etiquetas, milestones e issues                   |
-| 6    | Asignación de tareas pendientes de cuarta semana.      |
+| 6    | Asignación de tareas pendientes de la sexta semana.      |
 
 ## Video de reunión de equipo de trabajo.
 
