@@ -44,6 +44,7 @@ Seleccionar pestaña prototipo para ver flujos entre pantallas.
 ## Sprint 2
 - [Sprint Backlog 2](https://github.com/dfgoUniandes/moviles-djam-uniandes/wiki/Sprint-Backlog-2)
 - [Tablero de tareas Sprint 2](https://github.com/dfgoUniandes/moviles-djam-uniandes/projects/3)
+- [Estrategia de pruebas V2]()
 
 ## Sprint 3
 - [Sprint Backlog 3](https://github.com/dfgoUniandes/moviles-djam-uniandes/wiki/Sprint-Backlog-3)
