@@ -7,3 +7,5 @@
 ![AccionesMejorasRetro3](https://user-images.githubusercontent.com/78925077/143333548-317a1441-7da5-41f7-ab98-ee8acda0a43c.PNG)
 
 ## Video Retrospectiva Sprint 2
+
+[Retrospectiva Sprint 2](https://drive.google.com/file/d/1gsrtZATXKkBZza67cStAw0dDEK7sdNBO/view?usp=sharing)
