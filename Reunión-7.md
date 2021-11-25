@@ -11,4 +11,4 @@
 
 ## Video de reunión de equipo de trabajo.
 
-## [Video](https://drive.google.com/file/d/1vSpvmSvV1qsWbgTEuMN3MRX9Xsu89u4H/view?usp=sharing)
+## [Video de reunión 7](https://drive.google.com/file/d/1vSpvmSvV1qsWbgTEuMN3MRX9Xsu89u4H/view?usp=sharing)
