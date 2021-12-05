@@ -32,7 +32,7 @@
 - [Retrospectiva Sprint 0](https://github.com/dfgoUniandes/moviles-djam-uniandes/wiki/Retrospectiva)
 
 ## Diseño
-### - [Prototipo navegable](https://www.figma.com/proto/vdMwibLod7R1apAbPFxJo5/Vinyls-djam?node-id=221%3A1894&scaling=scale-down&page-id=221%3A1891&starting-point-node-id=221%3A1894&show-proto-sidebar=1)
+### - [Prototipo navegable](https://www.figma.com/proto/vdMwibLod7R1apAbPFxJo5/Vinyls-djam?node-id=234%3A1999&scaling=scale-down&page-id=221%3A1891&starting-point-node-id=221%3A1894&show-proto-sidebar=1)
 - [Mockups Vynils djam](https://www.figma.com/file/vdMwibLod7R1apAbPFxJo5/Vinyls-djam?node-id=221%3A1891) 
 Seleccionar pestaña prototipo para ver flujos entre pantallas.
 
