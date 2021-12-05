@@ -11,6 +11,7 @@
 |[HU06](https://github.com/dfgoUniandes/moviles-djam-uniandes/wiki/HU06) |Consultar la información detallada de coleccionista|Como usuario visitante quiero ver el detalle de un coleccionista para conocer sus gustos musicales| 5 PHU |
 |[HU07](https://github.com/dfgoUniandes/moviles-djam-uniandes/wiki/HU07) |Crear un álbum|Como coleccionista quiero agregar un álbum al listado| 8 PHU |
 |[HU09](https://github.com/dfgoUniandes/moviles-djam-uniandes/wiki/HU09) |Comentar un álbum|Como coleccionista quiero comentar un álbum para dar a conocer mi opinión| 5 PHU |
+|HU13 |Crear premios|Como coleccionista quiero crear nuevos premios para poder asociarlos a los artistas| 5 PHU |
 
 ## Historias de usuario opcionales.
 | ID | Nombre | Resumen |
@@ -19,6 +20,5 @@
 |HU10 |Agregar artistas favoritos|Como coleccionista quiero agregar mis artistas favoritos para que los demás usuarios conozcan mis gustos musicales|
 |HU11 |Agregar álbum a coleccionista|Como coleccionista quiero agregar un álbum para poder venderlo o intercambiarlo|
 |HU12 |Agregar músicos a una banda|Como coleccionista quiero agregar músicos a una banda para actualizar su información|
-|HU13 |Crear premios|Como coleccionista quiero crear nuevos premios para poder asociarlos a los artistas|
 |HU14 |Agregar un premio a un artista|Como coleccionista quiero agregar a un premio a un artista para actualizar su información|
 |HU15 |Agregar un álbum a un artista|Como coleccionista quiero agregar un álbum a un artista para actualizar su información|
