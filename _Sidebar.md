@@ -21,6 +21,7 @@
 - [Reunión 5](https://github.com/dfgoUniandes/moviles-djam-uniandes/wiki/Reuni%C3%B3n-5)
 - [Reunión 6](https://github.com/dfgoUniandes/moviles-djam-uniandes/wiki/Reuni%C3%B3n-6)
 - [Reunión 7](https://github.com/dfgoUniandes/moviles-djam-uniandes/wiki/Reuni%C3%B3n-7)
+- [Reunión 8](https://github.com/dfgoUniandes/moviles-djam-uniandes/wiki/Reuni%C3%B3n-8)
 
 ## Inception
 
