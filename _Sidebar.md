@@ -50,7 +50,7 @@ Seleccionar pestaña prototipo para ver flujos entre pantallas.
 - [Estrategia de pruebas Version 2](https://drive.google.com/file/d/1KSAq483NdDeYka7mWrydI7YfRFFufiCg/view?usp=sharing)
 - [Microoptimizaciones realizadas, mejoras de uso de memoria y reporte de perfilamiento](https://drive.google.com/file/d/1EUOYTZwM8_vcqALbjYl5Rz34F-c1NUIl/view?usp=sharing)
 - [Retrospectiva Sprint 2](https://github.com/dfgoUniandes/moviles-djam-uniandes/wiki/Retrospectiva-Sprint-2)
-- [Calculo de velocidad Sprint 2](https://docs.google.com/spreadsheets/d/1rXtaQk5J-TUYL7_vzMsDp53WgYXIDA98/edit#gid=1301877158)
+- [Calculo de velocidad Sprint 2](https://github.com/dfgoUniandes/moviles-djam-uniandes/wiki/Calculo-de-velocidad-Sprint-2)
 - [Grafica de velocidad Sprint 2]()
 
 ## Sprint 3
