@@ -11,4 +11,4 @@
 
 ## Video de reunión de equipo de trabajo.
 
-### [Video de reunión 8]
+### [Video de reunión 8](https://drive.google.com/file/d/19p_u0GZwBcSOi3vW-LxnSUTfsBLSnAZJ/view?usp=sharing)
