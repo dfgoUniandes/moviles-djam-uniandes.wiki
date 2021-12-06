@@ -5,7 +5,6 @@
 ## Visión de arquitectura
 
 - [Introducción del proyecto](https://github.com/dfgoUniandes/moviles-djam-uniandes/wiki/Introducci%C3%B3n-del-proyecto)
-- [Entregables del proyecto]()
 - [Diagrama de contexto](https://drive.google.com/file/d/1EcNd87vWi6_BDFzqO7oEx0DSpsWAvEhW/view)
 - [Diagrama de GUI](https://drive.google.com/file/d/1tN2c36fvR-idINNcIbAmZ5DTd4ZNXNMw/view)
 - [Diagrama de Componentes](https://github.com/dfgoUniandes/moviles-djam-uniandes/wiki/Diagrama-de-Componentes)
@@ -56,6 +55,6 @@ Seleccionar pestaña prototipo para ver flujos entre pantallas.
 ## Sprint 3
 - [Sprint Backlog 3](https://github.com/dfgoUniandes/moviles-djam-uniandes/wiki/Sprint-Backlog-3)
 - [Tablero de tareas Sprint 3](https://github.com/dfgoUniandes/moviles-djam-uniandes/projects/4)
-- [Estrategia de pruebas Version 3]()
+- [Estrategia de pruebas Version 3](https://drive.google.com/file/d/12kUb8cUnrUjQwXjALgAqDSi58PxNFwZi/view?usp=sharing)
 - [Microoptimizaciones realizadas, mejoras de uso de memoria y reporte de perfilamiento](https://drive.google.com/file/d/1iXlkwIcuFaMVLUwG9qFRYLiEV0M0Swi6/view?usp=sharing)
 - [Resultados de pruebas de accesibilidad](https://drive.google.com/file/d/1guO1KvfJrsSxAwdvrp1soePBli3sXn9D/view?usp=sharing)
