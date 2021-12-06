@@ -54,3 +54,6 @@ Seleccionar pestaña prototipo para ver flujos entre pantallas.
 ## Sprint 3
 - [Sprint Backlog 3](https://github.com/dfgoUniandes/moviles-djam-uniandes/wiki/Sprint-Backlog-3)
 - [Tablero de tareas Sprint 3](https://github.com/dfgoUniandes/moviles-djam-uniandes/projects/4)
+- [Estrategia de pruebas Version 3]()
+- [Microoptimizaciones realizadas, mejoras de uso de memoria y reporte de perfilamiento]()
+- [Resultados de pruebas de accesibilidad]()
