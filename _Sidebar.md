@@ -51,7 +51,7 @@ Seleccionar pestaña prototipo para ver flujos entre pantallas.
 - [Microoptimizaciones realizadas, mejoras de uso de memoria y reporte de perfilamiento](https://drive.google.com/file/d/1EUOYTZwM8_vcqALbjYl5Rz34F-c1NUIl/view?usp=sharing)
 - [Retrospectiva Sprint 2](https://github.com/dfgoUniandes/moviles-djam-uniandes/wiki/Retrospectiva-Sprint-2)
 - [Calculo de velocidad Sprint 2](https://github.com/dfgoUniandes/moviles-djam-uniandes/wiki/Calculo-de-velocidad-Sprint-2)
-- [Grafica de velocidad Sprint 2]()
+- [Grafica de velocidad Sprint 2](https://user-images.githubusercontent.com/78274992/144774449-78b6c978-5039-4bbc-a9e7-5f3aeacdc568.png)
 
 ## Sprint 3
 - [Sprint Backlog 3](https://github.com/dfgoUniandes/moviles-djam-uniandes/wiki/Sprint-Backlog-3)
