@@ -10,7 +10,7 @@
 - [Diagrama de GUI](https://drive.google.com/file/d/1tN2c36fvR-idINNcIbAmZ5DTd4ZNXNMw/view)
 - [Diagrama de Componentes](https://github.com/dfgoUniandes/moviles-djam-uniandes/wiki/Diagrama-de-Componentes)
 - [Diagrama de Paquetes](https://github.com/dfgoUniandes/moviles-djam-uniandes/wiki/Diagrama-de-paquetes)
-- [Plantilla de pruebas manuales](https://docs.google.com/spreadsheets/d/14UiKkAtcP8juxG_l0d4UeX278eKMK_gE/edit?usp=sharing&ouid=109082892667410951992&rtpof=true&sd=true)
+- [Inventario de pruebas manuales](https://docs.google.com/spreadsheets/d/18w9lRQEM0ywwxzHA1ThEsF0IxknaSIkA/edit?usp=sharing&ouid=109082892667410951992&rtpof=true&sd=true)
 
 ## Reuniones y seguimientos
 - [Seguimiento sprints milestones](https://github.com/dfgoUniandes/moviles-djam-uniandes/milestones)
